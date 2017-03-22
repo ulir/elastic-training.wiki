@@ -49,7 +49,9 @@ POST /realestate/_search
          "field": "search",
          "document_type": "offer",
          "document": {
-            "location_city": "München"
+            "price" : 299000,
+            "location_city": "München",
+            "location_geo" : {"lat" : 48.16, "lon" : 11.58}
          }
       }
    }
